@@ -1,0 +1,13 @@
+body { background-color: #f8f9fa; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; transition: background-color 0.3s, color 0.3s; }
+.card { border-radius: 15px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); transition: transform 0.2s; }
+.card:hover { transform: translateY(-5px); }
+.btn-success { background: linear-gradient(45deg, #40a945, #20c997); border: none; }
+.btn-danger { background: linear-gradient(45deg, #dc3545, #fd7e14); border: none; }
+.navbar { box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+.table th { background-color: #007bff; color: white; }
+.alert { border-radius: 10px; animation: fadeIn 0.5s; }
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+.dark-mode { background-color: #343a40; color: white; }
+.dark-mode .card, .dark-mode .navbar, .dark-mode .breadcrumb { background-color: #495057; color: white; }
+.dark-mode .table th { background-color: #6c757d; }
+.pagination { justify-content: center; }
